@@ -47,7 +47,7 @@ BANNER = "\x1b[30;48;2;88;166;255m"  # Black text on Link Blue bg
 RESET = "\x1b[0m"
 
 DETAILS_COLUMN = 42
-PROMPT = "%sweijun@arhc%s ~> " % (BLUE_LINK, RESET)
+PROMPT = "%sweijun@arch%s ~> " % (BLUE_LINK, RESET)
 
 
 def visible_width(line):
@@ -149,8 +149,7 @@ def fetch_panel(terminal, stats, year):
     terminal.toggle_show_cursor(True)
     terminal.gen_prompt(terminal.curr_row + 2)
     terminal.gen_typing_text(
-        "%s# Hello World! Thanks for checking out my profile. I need an Internship, pretty pleaaase %s"
-        % (SUB, RESET),
+        "%s# Hello World! Thanks for checking out my profile. %s" % (SUB, RESET),
         terminal.curr_row,
         contin=True,
     )
